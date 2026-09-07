@@ -4,7 +4,7 @@
 
 **Computational Humanities | PhD Candidate at Universität Würzburg**
 
-Research Assistant at [Corpus monodicum](https://corpus-monodicum.de)
+Research Associate at [Corpus monodicum](https://corpus-monodicum.de)
 
 [Website](https://www.musikwissenschaft.uni-wuerzburg.de/team/eipert-tim-ma/) • [Google Scholar](https://scholar.google.de/citations?user=C4u0KQQAAAAJ&hl=de&oi=ao) • [Email](mailto:tim.eipert@uni-wuerzburg.de)
 
