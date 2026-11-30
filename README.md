@@ -16,22 +16,6 @@ Research Associate at [Corpus monodicum](https://corpus-monodicum.de)
 
 I am a researcher and developer specializing in the (statistical) analysis of cultural data. My work combines historical research with computational methods to analyze the cultural transmission, specifically the transmission of medieval music.
 
-**Core Competencies:**
-* **Data Science:** Bayesian Inference, Network Analysis, Statistical Modeling.
-* **Software Development:** Python (Package Development), Data Processing, XML/MEI standards.
-* **Domain:** MA degree in musicology and interested in all humanities & social sciences.
-
----
-
-### Languages & Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white" alt="R"/>
-  <img src="https://img.shields.io/badge/MEI-XML-orange" alt="MEI"/>
-</p>
-
 ---
 
 ### Current Research & Projects
